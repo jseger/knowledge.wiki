@@ -1,2 +1,2 @@
 Database Tools
-- SSMS (SQL Server Management Studio)
+- [SSSM (SQL Server Management Studio)](https://github.com/jseger/knowledge/wiki/SQL-Server-Management-Studio)
