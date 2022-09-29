@@ -1,3 +1,3 @@
-Methods for documentation
+## Documentation Tools
 
 - [Markdown](https://github.com/jseger/knowledge/wiki/Markdown)
