@@ -1,3 +1,4 @@
 - [Home](https://github.com/jseger/knowledge/wiki/)
+- [Design](https://github.com/jseger/knowledge/wiki/Design)
 - [Documentation](https://github.com/jseger/knowledge/wiki/Documentation)
 - [Tools](https://github.com/jseger/knowledge/wiki/Tools)
