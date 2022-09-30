@@ -4,4 +4,4 @@
 
 ## UI Design
 - [Colors](https://github.com/jseger/knowledge/wiki/Colors)
-- [Fonts](https://github.com/jseger/knowledge/wiki/Colors)
+- [Fonts](https://github.com/jseger/knowledge/wiki/Fonts)
