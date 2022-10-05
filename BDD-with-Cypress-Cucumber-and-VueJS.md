@@ -41,6 +41,7 @@ package.json
 
 ### Helpful Links
 
+- [Party Time Example](https://github.com/jseger/bdd-party-time-example)
 - [Cucumber Basics](https://github.com/badeball/cypress-cucumber-preprocessor/blob/master/docs/cucumber-basics.md)
 - [NPM](https://www.npmjs.com/package/cypress-cucumber-preprocessor)
 - [Video](https://www.youtube.com/watch?v=bS9Q0_uKAs8)
