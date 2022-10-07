@@ -6,7 +6,7 @@
 ## Frameworks
 ### Laravel
 - [Laravel-Hot-Reload-with-Vite](https://github.com/jseger/knowledge/wiki/Laravel-Hot-Reload-with-Vite)
-- [Laravel-and-VueJS](https://github.com/jseger/knowledge/wiki/Laravel and VueJS)
+- [Laravel and VueJS](https://github.com/jseger/knowledge/wiki/Laravel-and-VueJS)
 
 ## Current Projects
 
