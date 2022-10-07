@@ -1,10 +1,3 @@
----
-title: Moment.js
-category: JavaScript libraries
-layout: 2017/sheet
-updated: 2018-09-15
-tags: [Featurable]
----
 
 ### Parsing
 
