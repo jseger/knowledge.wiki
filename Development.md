@@ -8,3 +8,6 @@
 - [Laravel-Hot-Reload-with-Vite](https://github.com/jseger/knowledge/wiki/Laravel-Hot-Reload-with-Vite)
 
 ## Current Projects
+
+## Helpful Links
+- [macOS Setup Guide](https://sourabhbajaj.com/mac-setup/)
