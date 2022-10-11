@@ -5,7 +5,7 @@
 - [Git-Flow](https://danielkummer.github.io/git-flow-cheatsheet/)
   - A superset of commands to facilitate [successful branching model.](https://nvie.com/posts/a-successful-git-branching-model/)
 
-Mac Setup
+**Mac Setup**
 - [oh-my-zsh](https://ohmyz.sh/#install)
 - [Raycast](https://www.raycast.com/)
 - [Fig](https://fig.io)
