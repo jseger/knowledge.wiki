@@ -1,12 +1,12 @@
 The Speed of Trust is the actual speed things get done in an organization.
 
-**Traditional Business Forumla**
+**Traditional Business Formula**
 ```js
 // Strategy times Execution = Results
 S x E = R
 ```
 
-**Actual Real-world Formal**
+**Actual Real-world Formula**
 ```js
 // Strategy times Execution times Trust = Results
 (S x E)T = R
