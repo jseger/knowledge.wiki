@@ -4,7 +4,10 @@
 ## Frameworks
 
 ### JavaScript
+- [VueJS](https://vuejs.org/guide/introduction.html)
+- [BootstrapVue](https://bootstrap-vue.org/docs/components)
 - [Moment](https://github.com/jseger/knowledge/wiki/Moment)
+- [Qwik](https://qwik.builder.io/)
 
 ### Laravel
 - [Laravel-Hot-Reload-with-Vite](https://github.com/jseger/knowledge/wiki/Laravel-Hot-Reload-with-Vite)
