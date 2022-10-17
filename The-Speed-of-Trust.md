@@ -1,4 +1,4 @@
-The Speed of Trust is the actual speed things get done in an organization.
+[The Speed of Trust](https://amzn.to/3MGwAEg) is the actual speed things get done in an organization.
 
 **Traditional Business Formula**
 ```js
