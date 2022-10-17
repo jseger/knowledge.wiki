@@ -1,3 +1,5 @@
+[97 Things Every Engineering Manager Should Know](https://amzn.to/3CCjMtP)
+
 1. **One-on-One's**
 - Frequency depends on normal interactions.
 - Make every 4th one a retrospective about the one-on-one's
