@@ -4,6 +4,7 @@
 - [Git](https://github.com/jseger/knowledge/wiki/Git)
 - [Git-Flow](https://danielkummer.github.io/git-flow-cheatsheet/)
   - A superset of commands to facilitate [successful branching model.](https://nvie.com/posts/a-successful-git-branching-model/)
+- [ShellCheck.net](https://www.shellcheck.net/)
 
 **Mac Setup**
 - [oh-my-zsh](https://ohmyz.sh/#install)
