@@ -40,6 +40,17 @@
 - Teams need to work at a sustainable pace
 - As a manager, build an environment in which _flow_ can exist.
 
+6. **Career Conversations as an Engineering Manager**
+- IT'S NOT YOUR JOB TO CREATE THEIR CAREER PATHS
+- YOU ARE A TRUSTED GUIDE AND COACH
+- Ask questions
+  - Do you have goals and a timeline?
+  - What areas do you want to grow?
+  - What do you want to keep doing and what do you want to stop doing?
+- Ask them to keep track of the work they've done
+  - Projects, tasks, timeline, and IMPACT TO THE PRODUCT
+
+
 _More on the way..._
 
 ### Appendix ###
