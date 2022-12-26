@@ -1,7 +1,6 @@
 [Drive](https://amzn.to/3YKnjAw)
 
-## CARROTS AND STICKS: 
-### The Seven Deadly Flaws 
+### CARROTS AND STICKS: The Seven Deadly Flaws 
 1. They can extinguish intrinsic motivation. 
 2. They can diminish performance. 
 3. They can crush creativity. 
