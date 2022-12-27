@@ -8,3 +8,7 @@
 5. They can encourage cheating, shortcuts, and unethical behavior. 
 6. They can become addictive. 
 7. They can foster short-term thinking.
+
+### Self Determination Theory
+
+SDT begins with a notion of universal human needs. It argues that we have three innate psychological needs—competence, autonomy, and relatedness. When those needs are satisfied, we’re motivated, productive, and happy. When they’re thwarted, our motivation, productivity, and happiness plummet.
