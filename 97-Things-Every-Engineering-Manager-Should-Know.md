@@ -50,6 +50,23 @@
 - Ask them to keep track of the work they've done
   - Projects, tasks, timeline, and IMPACT TO THE PRODUCT
 
+7. **Communicating with Executives
+- The level of detail is inversely proportionate to the size of the company
+- Push info up early and often
+- Talking downward too much is distracting, discouraging, and inhibits autonomy
+- Tell them what you're going to tell them, tell them, and then tell them what you told them
+- Don't be evasive, Do answer with "I don't know," and prepare for detours
+- Use data and numbers to paint the picture
+- Lead and end with the goal
+
+8. **Communication as Craft
+- Meet people where they are
+- The impact of your words matters more than your intent
+- Reframe for positive
+- There's value in silence
+
+9. **Connect "The What" to "The Why"
+
 
 _More on the way..._
 
