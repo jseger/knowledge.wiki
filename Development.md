@@ -18,6 +18,7 @@
 - [Docker](https://github.com/jseger/knowledge/wiki/Docker)
 - [Docker-Compose](https://github.com/jseger/knowledge/wiki/Docker-Compose)
 - [NGINX](https://github.com/jseger/knowledge/wiki/NGINX)
+- [Seq](https://github.com/jseger/knowledge/wiki/Seq)
 
 ## Helpful Links
 - [macOS Setup Guide](https://sourabhbajaj.com/mac-setup/)
