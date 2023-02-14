@@ -13,9 +13,13 @@ services:
   web: 
     image: nginx
     ports: 
-      - "8080:80"
+      - "80:80"
     volumes:
       - ./conf:/etc/nginx/conf.d/
+
+networks:
+  proxynet:
+    name: custom_network
 ```
 
 Create a `default.conf` file on the host.
